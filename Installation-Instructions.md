@@ -21,17 +21,17 @@ Included in this package you will find some other useful goodies in the content 
   
 ### Shaders
 Some nice efficient shaders are also included.
-Decal - Comfortable, simple and efficient decal shader.
-Paralax - For users needing more than just normal maps, this shader allows the use of a height map to bring out paralax functionality.
-Particle Animated - This shader uses a clever "hack".  By using rotation it gives you a consistent starting point and ending point for flip book animated particles.  The rotation adjust is a multiplier in case you also want to use rotation for rotation.  Setting to 0 nullifies all rotation inputs, 1 is normal rotation.
-Particle Default - My standard particle shader.
-RMA - Efficient node for RMA style materials.
-RMA_DS - Double sided RMA.
-RMA_EM - RMA material with Emissive Controls.
-RMA_EM_O - RMA material with Emissive and Opacity.
-RMA-O - RMA with Opacity.
-RMA_O_Panner - Simple panner material useful for panned materials.
-Simple_Color - Simple efficient node for applying solid colors to your meshes.
-Simple_Color_O - Same as above with opacity controls.
+**Decal** - Comfortable, simple and efficient decal shader.  
+**Paralax** - For users needing more than just normal maps, this shader allows the use of a height map to bring out paralax functionality.  
+**Particle Animated** - This shader uses a clever "hack".  By using rotation it gives you a consistent starting point and ending point for flip book animated particles.  The rotation adjust is a multiplier in case you also want to use rotation for rotation.  Setting to 0 nullifies all rotation inputs, 1 is normal rotation.  
+**Particle Default** - My standard particle shader.  
+**RMA** - Efficient node for RMA style materials.  
+**RMA_DS** - Double sided RMA.  
+**RMA_EM** - RMA material with Emissive Controls.  
+**RMA_EM_O** - RMA material with Emissive and Opacity.  
+**RMA-O** - RMA with Opacity.  
+**RMA_O_Panner** - Simple panner material useful for panned materials.  
+**Simple_Color** - Simple efficient node for applying solid colors to your meshes.  
+**Simple_Color_O** - Same as above with opacity controls.  
 
 
