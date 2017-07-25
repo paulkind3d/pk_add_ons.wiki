@@ -5,21 +5,22 @@ Welcome to the pk_add_ons wiki!
 Transition from one vector to another.  Several Smoothing choices.
   
 ### Inputs
-From Vector – Starting point/vector  
-To Vector – Ending point/vector.  
-Transition Time – How long (in seconds) the transition should take  
-Transition Type – Easing functions.  
-Lerp Vector – Lerps from the From Vector to the To Vector
-Reset Lerp – Resets the Lerp
+**From Vector** – Starting point/vector  
+**To Vector** – Ending point/vector.  
+**Transition Time** – How long (in seconds) the transition should take  
+**Transition Type** – Easing functions.  
+**Lerp Vector** – Lerps from the From Vector to the To Vector
+**Reset Lerp** – Resets the Lerp
 
-Outputs
-Complete Out – Pulses when complete.
-Common Out – Fires Every Frame
-Complete – Signals “True” when complete, “False” if not.
-Ratio – Gives an output from 0 to 1 based on its percentage of completion.
-Vector Out – The current Position in the Lerp. 
-PK Add Ons > VR
-Laser Pointer
+### Outputs
+**Complete Out** – Pulses when complete.  
+**Common Out** – Fires Every Frame. 
+**Complete** – Signals “True” when complete, “False” if not.  
+**Ratio** – Gives an output from 0 to 1 based on its percentage of completion.  
+**Vector Out** – The current Position in the Lerp. 
+
+# PK Add Ons > VR
+##Laser Pointer
 Creates a highly customizable laser pointer 
 (supply your own mesh(s) for laser/contact or leave blank to use the default ones supplied)
  
