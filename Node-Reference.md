@@ -5,6 +5,7 @@ Welcome to the pk_add_ons wiki!
 ## Vector Lerp over Time
 Transition from one vector to another.  Several Smoothing choices.
   
+![Vector Lerp Over Time](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/vector_lerp_over_time.PNG)
 ### Inputs
 **From Vector** – Starting point/vector  
 **To Vector** – Ending point/vector.  
