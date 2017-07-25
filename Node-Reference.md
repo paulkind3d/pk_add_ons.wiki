@@ -105,6 +105,7 @@ Add a bunch of numbers together.
 
 ## Look at Unit
 Have one unit/mesh look at another unit.  Allows for smoothed start for extra goodness.
+![Look at Unit](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/look_at_unit.PNG)
 
 ## Super Concatenator
 Concatenates a bunch of strings together, allows you to use a custom concatenator plus prefix/suffix strings.
