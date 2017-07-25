@@ -4,7 +4,6 @@ Welcome to the pk_add_ons wiki!
   
 ## Vector Lerp over Time
 Transition from one vector to another.  Several Smoothing choices.
-  
 ![Vector Lerp Over Time](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/vector_lerp_over_time.PNG)
 ### Inputs
 **From Vector** – Starting point/vector  
@@ -25,7 +24,7 @@ Transition from one vector to another.  Several Smoothing choices.
   
 ## Laser Pointer
 Creates a highly customizable laser pointer (supply your own mesh(s) for laser/contact or leave blank to use the default ones supplied)  
- 
+![Laser Pointer](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/laser_pointer.PNG)
 ### Inputs
 **Hit Filter** – Enter the fit filter you want to use.  
 **Hit Types** – Selects the hit types (Dynamics, Statics, or Both) you want the laser to interact with.  
@@ -59,7 +58,7 @@ Creates a highly customizable laser pointer (supply your own mesh(s) for laser/c
 # PK Add Ons > Lights  
 ## Light Flicker  
 Flickers a light unit  
- 
+ ![Light Flicker](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/light_flicker.PNG)
 ### Inputs
 **Flicker Time Max** – The maximum amount of time in seconds a light will remain in a flicker state for.
 **Flicker Time Min** – The minimum amount of time in seconds a light will remain in a flicker state for.
@@ -76,7 +75,7 @@ Flickers a light unit
 # PK Add Ons > Materials
 Color to Percent 
 Lets you input a standard RGB (255, 255, 255) value and outputs a stingray appropriate color.
- 
+ ![Color to Percent](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/color_to_percent.PNG)
 
 ### Inputs
 **Color **– A vector containing the standard RGB values.  0-255.
@@ -87,7 +86,7 @@ Lets you input a standard RGB (255, 255, 255) value and outputs a stingray appro
 # PK Add Ons > Cursor  
 ## Enable/Disable Cursor 
 Toggles the cursor on and off.  
- 
+ ![Enable Disable Cursor](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/enable_disable_cursor.PNG)
 ### Inputs  
 **Enable Cursor** – Pulse once to activate the cursor.  
 **Disable Cursor** – Pulse once to disable the cursor.  
@@ -97,7 +96,7 @@ Out – Pulses each time any of the input events are fired.
 
 ## Super Debugger
 Debugs any data type, prints to screen or console, lets you even set a prefix/suffix message.
-
+![Super Debugger](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/super_debugger.PNG)
 ## System Time
 Output your computers time in string or numeric format.  Calculates the Meridiam, offers both 12h and 24h format.
 
