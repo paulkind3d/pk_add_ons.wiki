@@ -112,9 +112,9 @@ Have one unit or unit mesh look at specified unit.  Allows for smoothed start fo
 **Invert Z** - Allows you to flip the Z rotation axis if the rotation is reversed.  
 **Looker Unit** - The Unit that will be looking towards the Observed Unit.  
 **Looker Unit Mesh** - (Optional) Allows a specific mesh within the Looker Unit to look towards the Observed Unit.  
-**Observed Unit** - The Unit you want the Looker Unit / Looker Unit Mesh to look at.
+**Observed Unit** - The Unit you want the Looker Unit / Looker Unit Mesh to look at.  
 **Smooth Results** - Smooths the initial look.  
-**Stop Looking** - Boolean, If true will stop the look function.
+**Stop Looking** - Boolean, If true will stop the look function.  
 **Transition Time** - If Smooth Results is true, this time in seconds is how long it will take for the smooth operation to happen.
 
 ### Outputs
