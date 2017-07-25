@@ -41,7 +41,7 @@ Creates a highly customizable laser pointer (supply your own mesh(s) for laser/c
 **Level Update** – Activates/Runs the laser.  
   
 ### Outputs  
-**Hit **– Pulses once when it hits a new collision object.  
+**Hit**– Pulses once when it hits a new collision object.  
 **Not Hit** – Pulses once when it is no longer hitting a collision object.  
 **Common Out** – Pulses every frame.  
 **Distance/Laser Scale** – Gives the distance/laser length.  
