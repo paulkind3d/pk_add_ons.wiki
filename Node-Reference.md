@@ -125,7 +125,9 @@ Concatenates a bunch of strings together, allows you to use a custom concatenato
 
 ## Gaze Teleport
 Gaze in a direction, icon counts down, you teleport to the location.  No interaction required.
-NTh Update - Updates every Nth Update.  Great for sending messages to the console so you dont flood it.
+
+## NTh Update
+Updates every Nth Update.  Great for sending messages to the console so you dont flood it.
 
 ## Replace Material
 Swap Materials the easy way!
