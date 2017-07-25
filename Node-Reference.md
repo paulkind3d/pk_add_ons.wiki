@@ -104,8 +104,21 @@ Output your computers time in string or numeric format.  Calculates the Meridiam
 Add a bunch of numbers together.
 
 ## Look at Unit
-Have one unit/mesh look at another unit.  Allows for smoothed start for extra goodness.
+Have one unit or unit mesh look at specified unit.  Allows for smoothed start for extra goodness.
 ![Look at Unit](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/look_at_unit.PNG)
+
+### Inputs
+**Flat Rotation** – Boolean, if true, locks the z axis.  If false allows free rotation on all axis.  
+**Invert Z** - Allows you to flip the Z rotation axis if the rotation is reversed.  
+**Looker Unit** - The Unit that will be looking towards the Observed Unit.  
+**Looker Unit Mesh** - (Optional) Allows a specific mesh within the Looker Unit to look towards the Observed Unit.  
+**Observed Unit** - The Unit you want the Looker Unit / Looker Unit Mesh to look at.
+**Smooth Results** - Smooths the initial look.  
+**Stop Looking** - Boolean, If true will stop the look function.
+**Transition Time** - If Smooth Results is true, this time in seconds is how long it will take for the smooth operation to happen.
+
+### Outputs
+**Out** - Pulses every frame the Look At function is fed.
 
 ## Super Concatenator
 Concatenates a bunch of strings together, allows you to use a custom concatenator plus prefix/suffix strings.
