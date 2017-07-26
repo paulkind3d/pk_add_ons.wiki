@@ -132,7 +132,21 @@ Debugs any data type, prints to screen or console, lets you even set a prefix/su
 ![Super Debugger](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/super_debugger.PNG)  
   
 ## System Time
-Output your computers time in string or numeric format.  Calculates the Meridiam, offers both 12h and 24h format.
+Output the current time in string or numeric format.  Calculates the Meridiam, offers both 12h and 24h format.  
+  
+![System Time](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/system_time.PNG)
+  
+### Inputs
+**Twelve Hour Notation** - Chooses the format of the output.  If true, 12 hour notation, if false, 24 hour notation.
+
+### Outputs
+**Current Day (String/Numeric)** - Outputs the Current Day (1-7).  
+**Current Hour (String/Numeric)** - Outputs the current Hour (1-12 or 1-24 depending on notation selection).  
+**Current Minute (String/Numeric)** - Outputs the current Minute (0-60).  
+**Current Month (String/Numeric)** - Outputs the current Month (1-12).  
+**Current Second (String/Numeric)** - Outputs the current Second (0-60).  
+**Current Year (String/Numeric)** - Outputs the current Year (ie: 2017)
+**Meridiem** - Outputs whether the time is AM or PM.
 
 ## Super Sum
 Add a bunch of numbers together.
