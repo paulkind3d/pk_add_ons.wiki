@@ -1,8 +1,10 @@
 # PK Add Ons > Math 
   
 ## Vector Lerp over Time
-Transition from one vector to another.  Several Smoothing choices.
+Transition from one vector to another.  Several Smoothing choices.  
+  
 ![Vector Lerp Over Time](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/vector_lerp_over_time.PNG)
+  
 ### Inputs
 **From Vector** – Starting point/vector  
 **To Vector** – Ending point/vector.  
@@ -22,7 +24,9 @@ Transition from one vector to another.  Several Smoothing choices.
   
 ## Laser Pointer
 Creates a highly customizable laser pointer (supply your own mesh(s) for laser/contact or leave blank to use the default ones supplied)  
+  
 ![Laser Pointer](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/laser_pointer.PNG)
+  
 ### Inputs
 **Hit Filter** – Enter the fit filter you want to use.  
 **Hit Types** – Selects the hit types (Dynamics, Statics, or Both) you want the laser to interact with.  
@@ -81,7 +85,9 @@ In - Input action for the teleport to be used.
 # PK Add Ons > Lights  
 ## Light Flicker  
 Flickers a light unit  
- ![Light Flicker](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/light_flicker.PNG)
+  
+ ![Light Flicker](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/light_flicker.PNG)  
+  
 ### Inputs  
 **Flicker Time Max** – The maximum amount of time in seconds a light will remain in a flicker state for.  
 **Flicker Time Min** – The minimum amount of time in seconds a light will remain in a flicker state for.  
@@ -97,9 +103,10 @@ Flickers a light unit
 
 # PK Add Ons > Materials
 ## Color to Percent 
-Lets you input a standard RGB (255, 255, 255) value and outputs a stingray appropriate color.
- ![Color to Percent](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/color_to_percent.PNG)
-
+Lets you input a standard RGB (255, 255, 255) value and outputs a stingray appropriate color.  
+  
+ ![Color to Percent](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/color_to_percent.PNG)  
+  
 ### Inputs
 **Color **– A vector containing the standard RGB values.  0-255.
 
@@ -109,7 +116,9 @@ Lets you input a standard RGB (255, 255, 255) value and outputs a stingray appro
 # PK Add Ons > Cursor  
 ## Enable/Disable Cursor 
 Toggles the cursor on and off.  
- ![Enable Disable Cursor](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/enable_disable_cursor.PNG)
+  
+ ![Enable Disable Cursor](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/enable_disable_cursor.PNG)  
+  
 ### Inputs  
 **Enable Cursor** – Pulse once to activate the cursor.  
 **Disable Cursor** – Pulse once to disable the cursor.  
@@ -118,8 +127,10 @@ Toggles the cursor on and off.
 Out – Pulses each time any of the input events are fired.
 
 ## Super Debugger
-Debugs any data type, prints to screen or console, lets you even set a prefix/suffix message.
-![Super Debugger](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/super_debugger.PNG)
+Debugs any data type, prints to screen or console, lets you even set a prefix/suffix message.  
+  
+![Super Debugger](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/super_debugger.PNG)  
+  
 ## System Time
 Output your computers time in string or numeric format.  Calculates the Meridiam, offers both 12h and 24h format.
 
@@ -127,9 +138,10 @@ Output your computers time in string or numeric format.  Calculates the Meridiam
 Add a bunch of numbers together.
 
 ## Look at Unit
-Have one unit or unit mesh look at specified unit.  Allows for smoothed start for extra goodness.
-![Look at Unit](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/look_at_unit.PNG)
-
+Have one unit or unit mesh look at specified unit.  Allows for smoothed start for extra goodness.  
+  
+![Look at Unit](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/look_at_unit.PNG)  
+  
 ### Inputs
 **Flat Rotation** – Boolean, if true, locks the z axis.  If false allows free rotation on all axis.  
 **Invert Z** - Allows you to flip the Z rotation axis if the rotation is reversed.  
@@ -159,9 +171,10 @@ Swaps materials but remembers its original material.  Use reset to return the ma
 Run down a sequence with each consecutive click.  Allows for looping, notifies when the sequence is complete and more.  Great for switching cameras in a sequence, or well anything you need to do regarding sequential input pulses.
 
 ## Do Once with Reset
-Outputs only once until reset.
-![Do Once With Reset](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/do_once.PNG)
-
+Outputs only once until reset.  
+  
+![Do Once With Reset](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/do_once.PNG)  
+  
 ### Inputs
 **Do Once** - Repeated Pulses will only continue through the "controlled out" the first time.  Thereafter all other pulses are ignored.  
 **Reset** - Pulse to reset and allow another pass through.  
