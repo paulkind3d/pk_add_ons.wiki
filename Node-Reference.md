@@ -170,7 +170,25 @@ Have one unit or unit mesh look at specified unit.  Allows for smoothed start fo
 **Out** - Pulses every frame the Look At function is fed.
 
 ## Super Concatenator
-Concatenates a bunch of strings together, allows you to use a custom concatenator plus prefix/suffix strings.
+Concatenates a bunch of strings together, allows you to use a custom concatenator plus prefix/suffix strings.  
+  
+![Super Concatenator](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/system_time.PNG)
+  
+### Inputs
+**Concatenator** - The separator you wish to use.  (ie: , / : space ) 
+**Message 1** - 1st String you want to concatenate.
+**Message 2** - 2nd string you want to concatenate.
+**Message 3** - 3rd string you want to concatenate.
+**Message 4** - 4th string you want to concatenate.
+**Message 5** - 5th string you want to concatenate.
+**Message 6** - 6th string you want to concatenate.
+**Message 7** - 7th string you want to concatenate.
+**Message 8** - 8th string you want to concatenate.
+**Prefix** - A prefix to the concatenated string.
+**Suffix** - A suffix to the concatenated string.
+  
+### Outputs
+**Concatenated String** - The output string.
 
 ## NTh Update
 Updates every Nth Update.  Great for sending messages to the console so you dont flood it.
