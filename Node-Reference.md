@@ -63,18 +63,18 @@ Gaze in a direction, icon counts down, you teleport to the location.  No other i
 ![Gaze Teleport](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/gaze_teleport.PNG)
 
 ## Inputs  
-Collision Filter - Allows for a specified collision filter to be used for gazing interaction.  
-Collision Type - Allows for Collision Type selection (Static, Dynamic, Both).  
-Gaze Allowance - Gaze distance required to break the teleport countdown.  
-Gaze Length - Maximum distance permitted forgaze/teleport.
-Gaze Position - The starting Location of the Gaze.  
-Gaze Rotation - The rotation of the gaze.  
-HMD Scale -  The scale of the HMD.  
-HMD Type - Allows you to choose you HMD type.  
-Teleport Icon - Optionally you can supply a custom teleport icon.  An animated Icon is supplied by default if a unit is not supplied.  
-Teleport Time - The duration of the countdown timer before teleporting.  
-Trigger Time - How long you need to gaze at a specific spot before the teleport teleport function starts.  
-In - Input action for the teleport to be used.  
+**Collision Filter** - Allows for a specified collision filter to be used for gazing interaction.  
+**Collision Type** - Allows for Collision Type selection (Static, Dynamic, Both).  
+**Gaze Allowance** - Gaze distance required to break the teleport countdown.  
+**Gaze Length** - Maximum distance permitted forgaze/teleport.
+**Gaze Position** - The starting Location of the Gaze.  
+**Gaze Rotation** - The rotation of the gaze.  
+**HMD Scale** -  The scale of the HMD.  
+**HMD Type** - Allows you to choose you HMD type.  
+**Teleport Icon** - Optionally you can supply a custom teleport icon.  An animated Icon is supplied by default if a unit is not supplied.  
+**Teleport Time** - The duration of the countdown timer before teleporting.  
+**Trigger Time** - How long you need to gaze at a specific spot before the teleport teleport function starts.  
+**In** - Input action for the teleport to be used.  
 
 ## Outputs
 **Teleport Complete** - Pulses once when a teleport has occurred.  
