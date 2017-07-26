@@ -39,7 +39,7 @@ Creates a highly customizable laser pointer (supply your own mesh(s) for laser/c
 **Start Laser** – Pulse once to start the laser.  
 **Stop Laser** – Pulse once to Stop the laser.  
 **Level Update** – Activates/Runs the laser.  
-  
+
 ### Outputs  
 **Hit**– Pulses once when it hits a new collision object.  
 **Not Hit** – Pulses once when it is no longer hitting a collision object.  
@@ -54,6 +54,31 @@ Creates a highly customizable laser pointer (supply your own mesh(s) for laser/c
 **Hitting** – Replies with true/fasle for whether the laser is currently hitting a physics actor.  
 **Laser Contact Unit Out** – Gives access to the laser Unit.  
 **Laser Contact Unit** – Gives access to the laser contact unit.  
+
+## Gaze Teleport
+Gaze in a direction, icon counts down, you teleport to the location.  No other interaction required.  Useful for teleportation when no controller is wanted.
+
+![Gaze Teleport](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/gaze_teleport.PNG)
+
+## Inputs  
+Collision Filter - Allows for a specified collision filter to be used for gazing interaction.  
+Collision Type - Allows for Collision Type selection (Static, Dynamic, Both).  
+Gaze Allowance - Gaze distance required to break the teleport countdown.  
+Gaze Length - Maximum distance permitted forgaze/teleport.
+Gaze Position - The starting Location of the Gaze.  
+Gaze Rotation - The rotation of the gaze.  
+HMD Scale -  The scale of the HMD.  
+HMD Type - Allows you to choose you HMD type.  
+Teleport Icon - Optionally you can supply a custom teleport icon.  An animated Icon is supplied by default if a unit is not supplied.  
+Teleport Time - The duration of the countdown timer before teleporting.  
+Trigger Time - How long you need to gaze at a specific spot before the teleport teleport function starts.  
+In - Input action for the teleport to be used.  
+
+## Outputs
+**Teleport Complete** - Pulses once when a teleport has occurred.  
+**Common Out** - Pulses whenever "In" is triggered.  
+**Icon Distance** - Outputs the Icons distance from the Gaze Position.  
+**Teleport Percent Complete** - Outputs from 0 to 1 denoting its completion percentage.  
 
 # PK Add Ons > Lights  
 ## Light Flicker  
@@ -122,9 +147,6 @@ Have one unit or unit mesh look at specified unit.  Allows for smoothed start fo
 
 ## Super Concatenator
 Concatenates a bunch of strings together, allows you to use a custom concatenator plus prefix/suffix strings.
-
-## Gaze Teleport
-Gaze in a direction, icon counts down, you teleport to the location.  No interaction required.
 
 ## NTh Update
 Updates every Nth Update.  Great for sending messages to the console so you dont flood it.
