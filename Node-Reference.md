@@ -1,5 +1,3 @@
-Welcome to the pk_add_ons wiki!
-
 # PK Add Ons > Math 
   
 ## Vector Lerp over Time
