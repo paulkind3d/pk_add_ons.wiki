@@ -163,8 +163,8 @@ Outputs only once until reset.
 ![Do Once With Reset](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/do_once.PNG)
 
 ### Inputs
-**Do Once** - Repeated Pulses will only continue through the "controlled out" the first time.  Thereafter all other pulses are ignored.
-**Reset** - Pulse to reset and allow another pass through.
+**Do Once** - Repeated Pulses will only continue through the "controlled out" the first time.  Thereafter all other pulses are ignored.  
+**Reset** - Pulse to reset and allow another pass through.  
 
 ### Outputs
 **Controlled Out** - Pulses only once until reset.
