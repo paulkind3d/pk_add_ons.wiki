@@ -190,8 +190,7 @@ Concatenates a bunch of strings together, allows you to use a custom concatenato
 ### Outputs
 **Concatenated String** - The output string.
 
-## NTh Update
-Updates every Nth Update.  Great for sending messages to the console so you dont flood it.
+
 
 ## Replace Material
 Swap Materials the easy way!
@@ -199,8 +198,7 @@ Swap Materials the easy way!
 ## Replace and Remember Material
 Swaps materials but remembers its original material.  Use reset to return the material to its original.  Use reset all to return any meshes youve swapped materials on to their original state.
 
-## Single Sequence
-Run down a sequence with each consecutive click.  Allows for looping, notifies when the sequence is complete and more.  Great for switching cameras in a sequence, or well anything you need to do regarding sequential input pulses.
+
 
 ## Do Once with Reset
 Outputs only once until reset.  
@@ -216,3 +214,26 @@ Outputs only once until reset.
 
 ## Simple Timer
 An easy to use timer in seconds that allows you to set/reset whenever you need.  Set/Reset with Set Timer input, Test with Check Timer input.
+
+# PK Add Ons > FlowControl
+
+## Single Sequence
+Run down a sequence with each consecutive click.  Allows for looping, notifies when the sequence is complete and more.  Great for switching cameras in a sequence, or well anything you need to do regarding sequential input pulses.
+
+## NTh Update
+Updates every Nth Update.  Great for sending messages to the console so you don't flood it.
+
+## Multi-Bool Tester
+Allows you to test multiple Boolean inputs to see if they pass.
+
+![Multi-Bool Tester](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/multi_bool_tester.PNG)
+
+### Inputs
+**Bool_#_In** - The boolean you want to test against the rule.  
+**Bool_#_Rule** - The boolean state required for the given boolean to pass.  
+
+### Outputs
+**Passed Test** - Pulses when all booleans are in accordance with their rules.
+**Common Out** - Pulses whenever the test is performed.
+
+
