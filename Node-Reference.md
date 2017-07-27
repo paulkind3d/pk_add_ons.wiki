@@ -233,7 +233,7 @@ Allows you to test multiple Boolean inputs to see if they pass.
 **Bool_#_Rule** - The boolean state required for the given boolean to pass.  
 
 ### Outputs
-**Passed Test** - Pulses when all booleans are in accordance with their rules.
+**Passed Test** - Pulses when all booleans are in accordance with their rules.  
 **Common Out** - Pulses whenever the test is performed.
 
 
