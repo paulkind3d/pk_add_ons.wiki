@@ -8,3 +8,11 @@ Lets you input a standard RGB (255, 255, 255) value and outputs a stingray appro
 
 ### Outputs
 **Percent** – A vector containing the RGB values as a percent. 0-1
+
+## Replace Material
+Swap Materials the easy way!
+
+## Replace and Remember Material
+Swaps materials but remembers its original material.  Use reset to return the material to its original.  Use reset all to return any meshes youve swapped materials on to their original state.
+
+
