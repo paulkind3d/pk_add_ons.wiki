@@ -1,8 +1,4 @@
-## Super Debugger
-Debugs any data type, prints to screen or console, lets you even set a prefix/suffix message.  
-  
-![Super Debugger](https://github.com/paulkind3d/pk_add_ons/blob/master/wiki_images/super_debugger.PNG)  
-  
+
 ## System Time
 Output the current time in string or numeric format.  Calculates the Meridiam, offers both 12h and 24h format.  
   
